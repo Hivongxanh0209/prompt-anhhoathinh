@@ -1,0 +1,5 @@
+{
+  "name": "Trình tạo Prompt Video Hoạt hình",
+  "description": "Một ứng dụng giúp tạo prompt video 8 giây cho VEO và hình ảnh nhân vật nhất quán từ một kịch bản đầu vào.",
+  "requestFramePermissions": []
+}
